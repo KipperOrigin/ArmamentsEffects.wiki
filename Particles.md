@@ -25,3 +25,5 @@ Visual :<br>
 
 Note, these are not case sensitive, but should include underscores.
 Note, it would be suggested to use the Sound tag for sounds.
+
+[Home](https://github.com/KipperOrigin/ArmamentsEffects/wiki)
