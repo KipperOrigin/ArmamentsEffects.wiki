@@ -1,4 +1,4 @@
-**Sounds should be used as (Playsound/Play) {sound} {player/local} <br>**
+**Sounds should be used as (Playsound/Play) {sound} [player/local] <br>**
 Sounds play a sound on contact when an enemy. If the setting is blank, or player, it will send the sound only to the player. If the setting is local, it will send the sound in the local area.
 
 Sounds
