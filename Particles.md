@@ -1,8 +1,8 @@
-Effects are set up as (Display/Particle) {effect} {data number} <br>
+**Effects are set up as (Display/Particle) {effect} {data number} <br>**
 The Data number is used for things such as different potion splashes.
 
 Effects <br>
-Sounds
+Sounds :
 * Blaze_Shoot
 * Bow_Fire
 * Click1
