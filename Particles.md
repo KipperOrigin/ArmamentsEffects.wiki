@@ -1,8 +1,7 @@
-
-Effects are set up as <Display/Particle> {effect} {data number}
+Effects are set up as (Display/Particle) {effect} {data number}
 The Data number is used for things such as different potion splashes.
 
-Effects
+Effects <br>
 Sounds
 * Blaze_Shoot
 * Bow_Fire
@@ -16,11 +15,12 @@ Sounds
 * Step_Sound
 * Zombie_Chew_Iron_Door
 * Zombie_Chew_Wooden_Door
-* Zombie_Destroy_Door
+* Zombie_Destroy_Door <br>
 Visual
 * Ender_Signal
 * Mobspawner_Flames
 * Potion_Break
 * Smoke
 
+Note, these are not case sensitive, but should include underscores.
 Note, it would be suggested to use the Sound tag for sounds.
