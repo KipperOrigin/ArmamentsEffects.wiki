@@ -1,4 +1,4 @@
-Effects are set up as (Display/Particle) {effect} {data number}
+Effects are set up as (Display/Particle) {effect} {data number} <br>
 The Data number is used for things such as different potion splashes.
 
 Effects <br>
@@ -16,7 +16,8 @@ Sounds
 * Zombie_Chew_Iron_Door
 * Zombie_Chew_Wooden_Door
 * Zombie_Destroy_Door <br>
-Visual
+
+Visual <br>
 * Ender_Signal
 * Mobspawner_Flames
 * Potion_Break
