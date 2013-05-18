@@ -24,3 +24,5 @@ Potions :<br>
 > * Wither
 
 Note, these are not case sensitive, but underscores are required.
+
+[Home](https://github.com/KipperOrigin/ArmamentsEffects/wiki)
