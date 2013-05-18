@@ -35,3 +35,5 @@ Mobs :<br>
 > * Zombie
 
 Note, these are not case sensitive.
+
+[Home](https://github.com/KipperOrigin/ArmamentsEffects/wiki)
