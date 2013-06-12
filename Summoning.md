@@ -1,5 +1,5 @@
 **Use as (Summon/Spawn) {mob}<br>**
-Summoning allows the player to spawn a monster upon right click and will decrease the durability of an item, or remove it if it has no durability. If the monster is a wolf, it will be automatically tamed as the owner.<br>
+Summoning allows the player to spawn a monster upon right click and will no longer remove the item unless the durability effect is present. If the monster is a wolf, it will be automatically tamed as the owner.<br>
 
 Mobs :<br>
 > * Bat
