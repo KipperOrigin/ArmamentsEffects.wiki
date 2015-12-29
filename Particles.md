@@ -1,5 +1,5 @@
 **Effects are set up as (Display/Particle) {effect} {data number} <br>**
-The Data number is used for things such as different potion splashes.
+The Data number is used for things such as different potion splashes and does not effect every effect, but it is required.
 
 Effects <br>
 Sounds :
