@@ -16,12 +16,44 @@ Sounds :
 > * Zombie_Chew_Iron_Door
 > * Zombie_Chew_Wooden_Door
 > * Zombie_Destroy_Door <br>
+> * 
 
 Visual :<br>
+> * Cloud
+> * Coloured_Dust
+> * Crit
 > * Ender_Signal
+> * Explosion
+> * Explosion_Large
+> * Explosion_Huge
+> * Fireworks_Spark
+> * Flame
+> * Flying_Glyph
+> * Footstep
+> * Happy_Villager
+> * Heart
+> * Instant_Spell
+> * Large_Smoke
+> * Lava_Pop
+> * Lavadrip
+> * Magic_Crit
 > * Mobspawner_Flames
+> * Note
+> * Particle_Smoke
+> * Portal
 > * Potion_Break
-> * Smoke
+> * Potion_Swirl
+> * Potion_Swirl_Transparent
+> * Slime
+> * Small_Smoke
+> * Snow_Shovel
+> * Snowball_Break
+> * Spell
+> * Splash
+> * Villager_Thundercloud
+> * Void_Fog
+> * Waterdrip
+> * Witch_Magic
 
 Note, these are not case sensitive, but should include underscores.
 Note, it would be suggested to use the Sound tag for sounds.
