@@ -55,6 +55,24 @@ Visual :<br>
 > * Waterdrip
 > * Witch_Magic
 
+Potion Colors
+> 1. Light Purple
+> 2. Light Blue
+> 3. Orange
+> 4. Green
+> 5. Light Red
+> 6. Dark Blue
+> 7. Blue
+> 8. Dark Grey
+> 9. Red
+> 10. Light Grey
+> 11. Lime Green
+> 12. Dark Red
+> 13. Another Blue
+> 14. Grey
+> 15. Another Blue
+> 16. Another Blue
+
 Note, these are not case sensitive, but should include underscores.
 Note, it would be suggested to use the Sound tag for sounds.
 
