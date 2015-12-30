@@ -71,7 +71,7 @@ Potion Colors
 > 13. Another Blue
 > 14. Grey
 > 15. Another Blue
-> 16. Another Blue
+> 16. Extremely Over Dark Navy Aquamarine Sky Baby Blue
 
 Note, these are not case sensitive, but should include underscores.
 Note, it would be suggested to use the Sound tag for sounds.
