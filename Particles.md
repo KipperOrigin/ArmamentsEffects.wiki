@@ -1,5 +1,5 @@
-**Effects are set up as (Display/Particle) {effect} {data number} <br>**
-The Data number is used for things such as different potion splashes and does not effect every effect, but it is required.
+**Effects are set up as (Display/Particle) {effect} {data number} {timer}<br>**
+The Data number is used for things such as different potion splashes and does not effect every effect, but it is required. The timer will change how often the effect is played. Effect every # ticks. (1 tick = 1/20th second)
 
 Effects <br>
 Sounds :
