@@ -1,5 +1,5 @@
-**Effects are set up as (Display/Particle) {effect} {data number} {timer}<br>**
-The Data number is used for things such as different potion splashes and does not effect every effect, but it is required. The timer will change how often the effect is played. Effect every # ticks. (1 tick = 1/20th second)
+**Effects are set up as (Display/Particle) {effect} {data number} {timer} (permanent)<br>**
+The Data number is used for things such as different potion splashes and does not effect every effect, but it is required. The timer will change how often the effect is played. Effect every # ticks. (1 tick = 1/20th second) The permanent tag is optional. If a particle effect is permanent it will send the player a message taskid = #. This can be used to cancel specific tasks via killparticle.
 
 Effects <br>
 Sounds :
