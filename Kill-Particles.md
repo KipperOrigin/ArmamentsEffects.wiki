@@ -1,0 +1,3 @@
+**Use as (KillParticle/KillParticles) {taskId} {taskId} {taskId} ...**
+
+This will kill a task that is running particles/lightning/firework particles. When you set a particle to permanent, it will continue to play after it hits the ground. taskId = # will be sent to the player. If you use the command without any taskId's after KillParticle/KillParticles it will kill every task, thus killing all particles/lightning/firework particles ran by the effect. This is to be used in extreme cases for safety, or till kill all particles from an event such as valentines day. If you add the taskId after KillParticle/KillParticles, it will only kill the taskIds you listed. Make sure to use taskIds that are running or it won't kill the other taskIds you have listed.
