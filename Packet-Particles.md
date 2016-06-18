@@ -1,5 +1,7 @@
 **Effects are set up as (PacketParticle/PacketParticles) <Particle> <Particle Spread> (offset x) (offset y) (offset z) (spread x) (spread y) (spread z) (material) (timer) (delay) (permanent)**
 
+You only need to put Particle and Particle Spread. However the rest of the options will provide more customization.
+
 * Particle - Used to determine what type of particle is used
 * Particle Spread - Used to determine how the particle will act, whether it stay still or move (GL with figuring out how all these work) Note: Explosion_Normal will set it to a single particle. This is the assumption that it's because the value is 0.
 * offset x/y/z - Determines the origin of the particle relative to the location of the arrow. These can be any numbers with decimals, or an X to skip.
