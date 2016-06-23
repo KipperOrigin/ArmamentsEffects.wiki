@@ -1,4 +1,4 @@
-**Effects are set up as (PacketParticle/PacketParticles) <Particle> <Particle Spread> (offset x) (offset y) (offset z) (spread x) (spread y) (spread z) (material) (timer) (delay) (permanent)**
+**Effects are set up as (PacketParticle/PacketParticles) (Particle) (Particle Spread) (offset x) (offset y) (offset z) (spread x) (spread y) (spread z) (material) (timer) (delay) (permanent)**
 
 You only need to put Particle and Particle Spread. However the rest of the options will provide more customization.
 
